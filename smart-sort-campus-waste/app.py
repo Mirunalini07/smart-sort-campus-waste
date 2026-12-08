@@ -125,3 +125,5 @@ def create_app(config=None):
 
 if __name__ == "__main__":
     create_app().run(debug=os.environ.get("FLASK_DEBUG") == "1", host="0.0.0.0")
+
+# GitHub connection test
