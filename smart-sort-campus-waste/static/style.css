@@ -1,0 +1,27 @@
+:root{--ink:#1d2a22;--paper:#f7f8f4;--line:#d9ddd3;--accent:#1b5e3f;--cat:#1b5e3f}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.55 "Noto Sans Tamil","Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+header{display:flex;justify-content:space-between;align-items:center;padding:.8rem 1rem;border-bottom:1px solid var(--line);gap:1rem;flex-wrap:wrap}
+header a{color:var(--ink);text-decoration:none;margin-right:1rem}
+.brand{font-weight:700;font-size:1.15rem}
+main{max-width:720px;margin:0 auto;padding:1rem}
+h1{font-size:1.9rem;line-height:1.2;margin:.5rem 0}
+.hero{background:var(--cat);color:#fff;padding:1.4rem 1rem;margin:-1rem -1rem 1rem}
+.hero h1{margin:0}.hero p{margin:.2rem 0 0;opacity:.9}
+.lang a{padding:.25rem .6rem;border:1px solid var(--line);border-radius:4px;text-decoration:none;color:var(--ink)}
+.lang a.on{background:var(--ink);color:#fff}
+ul.items{padding-left:1.2rem}
+.yes h2{color:#1b5e3f}.no h2{color:#b71c1c}
+label{display:block;margin:.8rem 0 .2rem;font-weight:600}
+select,input,textarea,button{font:inherit;padding:.6rem;width:100%;border:1px solid var(--line);border-radius:4px;background:#fff}
+button{background:var(--accent);color:#fff;border:0;cursor:pointer;margin-top:1rem}
+button.small{width:auto;padding:.3rem .7rem;margin:0}
+:focus-visible{outline:3px solid #f9a825;outline-offset:2px}
+.msg{background:#e3f1e7;border-left:4px solid var(--accent);padding:.6rem 1rem}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{text-align:left;padding:.45rem;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:.5rem;margin:.3rem 0}
+.bar span.fill{display:block;height:1.1rem;background:var(--accent);border-radius:2px}
+.tag{display:inline-block;width:.8rem;height:.8rem;border-radius:50%;margin-right:.4rem}
+.binlist a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.scroll{overflow-x:auto}

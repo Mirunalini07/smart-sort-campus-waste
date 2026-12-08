@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block body %}
+<h1>Staff sign in</h1>
+{% for m in get_flashed_messages() %}<p class="msg" role="alert">{{ m }}</p>{% endfor %}
+<form method="post">
+  <label for="password">Password</label>
+  <input id="password" type="password" name="password" required autofocus>
+  <button type="submit">Sign in</button>
+</form>
+{% endblock %}

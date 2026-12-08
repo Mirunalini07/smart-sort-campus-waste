@@ -1,0 +1,23 @@
+{% extends "base.html" %}{% block body %}
+<div class="hero" style="--cat:{{ cat.color }};background:{{ cat.color }}">
+  <h1>{{ cat.name[lang] }}</h1>
+  <p>{{ UI.location[lang] }}: {{ bin.location }} ({{ bin.code }})</p>
+</div>
+{% if sent %}<p class="msg" role="status">{{ UI.thanks[lang] }}</p>{% endif %}
+<section class="yes"><h2>{{ UI.yes[lang] }}</h2>
+<ul class="items">{% for i in cat.yes[lang] %}<li>{{ i }}</li>{% endfor %}</ul></section>
+<section class="no"><h2>{{ UI.no[lang] }}</h2>
+<ul class="items">{% for i in cat.no[lang] %}<li>{{ i }}</li>{% endfor %}</ul></section>
+<section><h2>{{ UI.report[lang] }}</h2>
+<form method="post" action="{{ url_for('report') }}">
+  <input type="hidden" name="bin_code" value="{{ bin.code }}">
+  <input type="hidden" name="lang" value="{{ lang }}">
+  <label for="status">{{ UI.report[lang] }}</label>
+  <select id="status" name="status" required>
+    {% for k, v in STATUSES.items() %}<option value="{{ k }}">{{ v[lang] }}</option>{% endfor %}
+  </select>
+  <label for="note">{{ UI.note[lang] }}</label>
+  <textarea id="note" name="note" rows="2" maxlength="300"></textarea>
+  <button type="submit">{{ UI.send[lang] }}</button>
+</form></section>
+{% endblock %}

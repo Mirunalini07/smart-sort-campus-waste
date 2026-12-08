@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% block body %}
+<h1>{{ "Campus bins" if lang=='en' else "வளாகத் தொட்டிகள்" }}</h1>
+<div class="binlist">
+{% for b in bins %}
+  <a href="{{ url_for('guide', code=b.code, lang=lang) }}">
+    <span class="tag" style="background:{{ CATEGORIES[b.category].color }}"></span>
+    <strong>{{ CATEGORIES[b.category].name[lang] }}</strong> - {{ b.location }} ({{ b.code }})
+  </a>
+{% endfor %}
+</div>
+{% endblock %}

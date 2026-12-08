@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Sort</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+  <div><a class="brand" href="{{ url_for('index', lang=lang) }}">Smart Sort</a>
+  <a href="{{ url_for('dashboard') }}">Staff</a></div>
+  <nav class="lang" aria-label="Language">
+    <a href="?lang=en" class="{{ 'on' if lang=='en' }}">English</a>
+    <a href="?lang=ta" class="{{ 'on' if lang=='ta' }}">தமிழ்</a>
+  </nav>
+</header>
+<main>{% block body %}{% endblock %}</main>
+</body>
+</html>
